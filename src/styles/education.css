@@ -1,0 +1,7 @@
+.timeline { position: relative; padding-left: 2rem; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: linear-gradient(var(--accent), transparent); }
+.timeline__item { position: relative; padding: 1.5rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); }
+.timeline__item::before { content: ""; position: absolute; left: -2rem; top: 1.9rem; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--accent); }
+.timeline__year { color: var(--accent); font-weight: 600; font-size: .9rem; }
+.timeline__item h3 { margin: .25rem 0 .5rem; }
+.timeline__item p { color: var(--muted); }

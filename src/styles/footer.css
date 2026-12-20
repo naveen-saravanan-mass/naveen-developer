@@ -1,0 +1,7 @@
+.footer { border-top: 1px solid var(--border); padding-block: 2.5rem; color: var(--muted); }
+.footer__inner { display: grid; gap: 1.25rem; }
+.footer strong { color: var(--text); }
+.footer ul { display: flex; flex-wrap: wrap; gap: 1.25rem; }
+.footer a { transition: color .2s; }
+.footer a:hover { color: var(--accent); }
+@media (min-width: 768px) { .footer__inner { grid-template-columns: 1fr auto; align-items: center; } .footer small { grid-column: 1 / -1; } }

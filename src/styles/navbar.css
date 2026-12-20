@@ -1,0 +1,20 @@
+.nav { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; animation: navIn .7s var(--ease) both; }
+.nav--solid { background: rgba(11,11,14,.85); border-color: var(--border); }
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .nav--solid { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); background: rgba(11,11,14,.6); }
+}
+@keyframes navIn { from { transform: translateY(-100%); } }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 4rem; }
+.nav__logo { font-weight: 700; font-size: 1.15rem; letter-spacing: -.02em; }
+.nav__logo span { color: var(--accent); }
+.nav__menu { position: absolute; top: 4rem; left: 0; right: 0; display: none; flex-direction: column; gap: .25rem; padding: 1rem 1.25rem 1.5rem; background: rgba(11,11,14,.97); border-bottom: 1px solid var(--border); }
+.nav__menu.is-open { display: flex; }
+.nav__menu a:not(.btn) { display: block; padding: .6rem 0; color: var(--muted); transition: color .2s; }
+.nav__menu a:not(.btn):hover { color: var(--text); }
+.nav__toggle { display: grid; gap: 5px; background: none; border: 0; padding: .6rem; cursor: pointer; }
+.nav__toggle span { width: 22px; height: 2px; background: var(--text); }
+@media (min-width: 900px) {
+  .nav__toggle { display: none; }
+  .nav__menu { position: static; display: flex; flex-direction: row; align-items: center; gap: 1.75rem; padding: 0; background: none; border: 0; }
+  .nav__menu a:not(.btn) { padding: 0; font-size: .95rem; }
+}

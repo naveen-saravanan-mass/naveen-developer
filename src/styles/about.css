@@ -1,0 +1,6 @@
+.about { display: grid; gap: 2rem; }
+.about > p { font-size: clamp(1.1rem, 1rem + .8vw, 1.5rem); line-height: 1.5; max-width: 40rem; }
+.about__facts { display: grid; gap: 1rem; }
+.about__facts li { padding: 1.25rem; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); color: var(--muted); }
+.about__facts strong { display: block; color: var(--text); margin-bottom: .25rem; }
+@media (min-width: 768px) { .about__facts { grid-template-columns: 1fr 1fr; } }
